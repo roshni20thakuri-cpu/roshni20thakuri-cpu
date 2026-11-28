@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>IT Support Specialist | CompTIA Security+ | Microsoft MD-102</strong>
+  <strong>IT Support Specialist | CompTIA Security+ Certified | SC-300 Certified | Microsoft MD-102</strong>
   <br />
   Cybersecurity Student at NEIU · Pursuing SOC Analyst Opportunities
 </p>
